@@ -1,0 +1,42 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.logo {
+    width: 200px;
+
+}
+.navButton{
+    width: 150;
+    padding: 5;
+    border: none;
+    background-color: hsl(220, 54%, 31%);
+    color: aliceblue;
+    font-weight: 800;
+}
+.bannerCurso{
+    width: 500px;
+    border-radius: 10px;
+
+}
+.container{
+    display: flex;
+    background-color: rgb(114, 181, 239);
+     border-radius: 10px;
+    gap: 10px;
+}
+.informacoes{
+    font-family: Arial, Helvetica, sans-serif
+}
+ul{
+    list-style: none;
+}
+li{
+    padding: 5px;
+    background-color: aliceblue;
+    color: rgb(59, 140, 211);
+    font-weight: 700;
+    margin-bottom: 5px;
+    border-radius: 50px;
+}
